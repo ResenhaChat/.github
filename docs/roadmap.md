@@ -5,8 +5,8 @@
 | 1 | Cadastro e login, canal Geral, mensagens em tempo real, presença, "digitando…", não lidas, perfil | ✅ Entregue |
 | 1.5 | Visual próprio, app instalável (PWA), notificações push e locais | ✅ Entregue |
 | 2 | Conversas privadas, grupos, canais públicos, papéis (dono/admin), avisos do sistema; fixar, silenciar e arquivar | ✅ Entregue |
-| 3 | Foto de perfil e de grupo, fotos, vídeos, arquivos (3a ✅); áudio gravado e visualização única (3b) | Em andamento |
-| 4 | Responder, editar, apagar para todos, reações, ticks de leitura, menções, busca | Planejada |
+| 3 | Foto de perfil e de grupo, fotos, vídeos, arquivos, áudio gravado e visualização única; limpeza de uploads órfãos | ✅ Entregue |
+| 4 | Responder, editar, apagar para todos, reações, ticks de leitura, indicador de atividade (digitando, gravando áudio, enviando mídia), menções, busca | Planejada |
 | 5 | Privacidade (quem vê online, visto por último, foto, recado), bloqueio, sessões ativas | Planejada |
 | 6 | Deploy automatizado no BTP e moderação | Planejada |
 | 7 | Ligação de áudio e vídeo, chamadas em grupo e compartilhamento de tela | Planejada |
