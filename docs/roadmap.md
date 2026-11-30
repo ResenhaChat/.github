@@ -11,6 +11,9 @@
 | 6 | Deploy automatizado no BTP e moderação | Planejada |
 | 7 | Ligação de áudio e vídeo, chamadas em grupo e compartilhamento de tela | Planejada |
 
+## Fase 4 em andamento
+- Link de convite para grupo entregue: token com hash, validade, limite de usos, revogação, prévia disponível a qualquer usuário autenticado, entrada idempotente e retorno ao convite após o login.
+
 ## Correções recentes
 - Celular: voltar a partir de um link direto de conversa (`#/c/<id>`) agora leva à lista de conversas; a seta da tela substitui a conversa no histórico.
 
