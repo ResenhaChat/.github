@@ -16,5 +16,7 @@
 
 ## Correções recentes
 - Celular: voltar a partir de um link direto de conversa (`#/c/<id>`) agora leva à lista de conversas; a seta da tela substitui a conversa no histórico.
+- Sair de um grupo (inclusive como dono ou admin) ou ser removido fecha a conversa sem erro (evento `conversation.left`).
+- Links no texto das mensagens ficam clicáveis.
 
 Ideias: enquetes, figurinhas/GIF, mensagens temporárias, status do dia, "café?" (chamada rápida para pausa).
