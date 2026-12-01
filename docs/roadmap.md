@@ -12,6 +12,7 @@
 | 7 | Ligação de áudio e vídeo, chamadas em grupo e compartilhamento de tela | Planejada |
 
 ## Fase 4 em andamento
+- Indicador de atividade entregue: "digitando…", "gravando áudio" e "enviando mídia" no cabeçalho e na lista de conversas.
 - Link de convite para grupo entregue: token com hash, validade, limite de usos, revogação, prévia disponível a qualquer usuário autenticado, entrada idempotente e retorno ao convite após o login.
 
 ## Correções recentes

@@ -32,7 +32,7 @@
   gravado como chave i18n + parâmetros e traduzido na leitura para o idioma de quem lê (`Accept-Language`).
 - **Tempo real**: toda escrita passa pelo OData (validada e transacional). Depois do commit, o service publica um evento no
   `RealtimeHub`, que avisa pelo WebSocket só quem pode ver. O front relê pelo OData. Eventos: `presence.snapshot`, `presence.changed`,
-  `message.created`, `conversation.read`, `conversation.created`, `conversation.updated`, `conversation.left`, `members.changed`, `message.viewed`, `user.updated`, `typing`
+  `message.created`, `conversation.read`, `conversation.created`, `conversation.updated`, `conversation.left`, `members.changed`, `message.viewed`, `user.updated`, `typing` (com `Activity`: digitando, gravando áudio, enviando mídia)
   (contrato em `srv/realtime/events.ts`).
 - **Mídia**: binário no banco. Upload em 2 passos: action `CreateUpload` → `PUT /Uploads(ID)/Content` (stream com limite contado:
   foto 10 MB, vídeo e arquivo 25 MB) → `SendMessage` com `Upload_ID`. Fotos e avatares são recodificados com `sharp` (webp, sem
