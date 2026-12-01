@@ -13,6 +13,7 @@
 
 ## Fase 4 em andamento
 - Indicador de atividade entregue: "digitando…", "gravando áudio" e "enviando mídia" no cabeçalho e na lista de conversas.
+- Enter envia a mensagem e Shift+Enter quebra linha, também no celular (tecla "Enviar" no teclado virtual).
 - Link de convite para grupo entregue: token com hash, validade, limite de usos, revogação, prévia disponível a qualquer usuário autenticado, entrada idempotente e retorno ao convite após o login.
 
 ## Correções recentes
