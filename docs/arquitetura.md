@@ -25,7 +25,7 @@
   rotativo (30 dias, guardado com hash). Reuso de refresh token derruba todas as sessões do usuário.
 - **Serviço `/service/Chat`** (só usuário autenticado): `People`, `Me`, `MySettings`, `Conversations`, `Members`, `Messages`,
   `PublicChannels` e as actions `SendMessage`, `MarkAsRead`, `StartDirect`, `CreateConversation`, `AddMembers`, `RemoveMember`,
-  `SetMemberRole`, `LeaveConversation`, `JoinChannel`, `EditMessage`, `DeleteMessage`, `ForwardMessage`, `SetReaction`, `MessageReceipts`, `PushPublicKey`, `SubscribePush`, `UnsubscribePush`, `SendPushTest`.
+  `SetMemberRole`, `LeaveConversation`, `JoinChannel`, `EditMessage`, `DeleteMessage`, `ForwardMessage`, `SetReaction`, `MessageReceipts`, `MessageOffset`, `PushPublicKey`, `SubscribePush`, `UnsubscribePush`, `SendPushTest`.
   Toda leitura é filtrada pelo usuário: conversa e mensagens só de quem é membro; e-mail e senha de terceiros nunca saem.
 - **Papéis**: quem cria um grupo ou canal vira dono. Dono e admins editam a conversa e gerenciam membros; só o dono promove e
   rebaixa admins. Canal com "só admins publicam" bloqueia o envio no servidor. Cada mudança vira um aviso do sistema na conversa,
