@@ -12,6 +12,7 @@
 | 7 | Ligação de áudio e vídeo, chamadas em grupo e compartilhamento de tela | Planejada |
 
 ## Fase 4 em andamento
+- Responder com citação e editar mensagem (até 15 min após o envio, só quem enviou; texto ou legenda), pelo menu da mensagem (botão, clique direito ou toque longo).
 - Indicador de atividade entregue: "digitando…", "gravando áudio" e "enviando mídia" no cabeçalho e na lista de conversas.
 - Enter envia a mensagem e Shift+Enter quebra linha, também no celular (tecla "Enviar" no teclado virtual).
 - Link de convite para grupo entregue: token com hash, validade, limite de usos, revogação, prévia disponível a qualquer usuário autenticado, entrada idempotente e retorno ao convite após o login.
