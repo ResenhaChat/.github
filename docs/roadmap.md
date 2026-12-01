@@ -12,6 +12,7 @@
 | 7 | Ligação de áudio e vídeo, chamadas em grupo e compartilhamento de tela | Planejada |
 
 ## Fase 4 em andamento
+- Reações com emoji (uma por pessoa, seletor completo) e ticks de enviada, entregue e lida, com "Informações" da mensagem.
 - Apagar para todos (quem enviou, ou dono/admin do grupo/canal) e encaminhar para até 5 conversas, com rótulo "Encaminhada".
 - Responder com citação e editar mensagem (até 15 min após o envio, só quem enviou; texto ou legenda), pelo menu da mensagem (botão, clique direito ou toque longo).
 - Indicador de atividade entregue: "digitando…", "gravando áudio" e "enviando mídia" no cabeçalho e na lista de conversas.
